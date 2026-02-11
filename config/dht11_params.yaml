@@ -1,0 +1,17 @@
+dht11_env_node:
+  ros__parameters:
+    # ── Fake Mode ──────────────────────────────────────
+    fake_mode: true             # true: random data, false: real GPIO
+
+    # ── GPIO Settings ──────────────────────────────────
+    gpio_pin: 4                 # BCM GPIO pin number (default: GPIO4)
+
+    # ── Publish Rate ────────────────────────────────────
+    publish_rate: 1.0           # Hz (DHT11 max ~1 Hz)
+
+    # ── TF Frame ────────────────────────────────────────
+    frame_id: "dht11_link"
+
+    # ── Variance ────────────────────────────────────────
+    temperature_variance: 0.0    # 0 = unknown
+    humidity_variance: 0.0       # 0 = unknown
